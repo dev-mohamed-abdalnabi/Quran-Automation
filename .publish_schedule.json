@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-16",
-  "target_minute": 625,
-  "target_cairo": "10:25",
-  "attempt_count": 1,
-  "scheduled_attempted": true
+  "date": "2026-12-17",
+  "target_minute": 643,
+  "target_cairo": "10:43",
+  "attempt_count": 0,
+  "scheduled_attempted": false
 }
